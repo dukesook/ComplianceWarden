@@ -1,0 +1,28 @@
++--------------------------------------+
+|       uncompressed validation        |
++--------------------------------------+
+
+Specification description: ISO/IEC 23001-17:2024 - The Uncompressed Codec
+
+[uncompressed][Rule #0] Error: Item #1 is of type unci, but is missing the 'uncC' item property
+
+========================================
+[uncompressed] 1 error(s), 0 warning(s).
+========================================
+
+===== Involved rules descriptions:
+
+[uncompressed][Rule #0] Uncompressed Image Items have the `uncC` property
+Each uncompressed image shall be associated with an UncompressedFrameConfigBox essential item property
+
++--------------------------------------+
+|          isobmff validation          |
++--------------------------------------+
+
+Specification description: ISO Base Media File Format
+MPEG-4 part 12 - ISO/IEC 14496-12 - m17277 (6th+FDAM1+FDAM2+COR1-R4)
+
+========================================
+[isobmff] No errors.
+========================================
+
